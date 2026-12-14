@@ -1,0 +1,34 @@
+# 编译产物与本机构建目录
+build/
+Debug/
+Release/
+.vs/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.d
+*.ilk
+*.pdb
+*.exp
+*.user
+*.vcxproj
+*.sln
+
+# 实验运行输出
+exp/exp4/sorted.txt
+exp/exp4/sorted_*.txt
+benchmark.csv
+*.csv
+*.log
+
+# 课程数据包（示例数据在本地合并进来；大体积基准/外部排序数据不提交）
+exp/*/data/
+exp/exp4/data/
+
+# 报告的 Word 中间稿（提交 PDF 即可）
+*.docx
+~$*.docx
