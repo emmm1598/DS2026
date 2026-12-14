@@ -45,7 +45,7 @@ void shell_sort_with_callback(vector<T>& data, Compare compare, sort_statistics&
                               OnGap on_gap) {
     size_type n = data.size();
     size_type gap = 1;
-    while (gap * 2 + 1 < n) gap = gap * 2 + 1;
+    while (gap * 2 + 1 <= n) gap = gap * 2 + 1;
     while (gap > 0) {
         for (size_type i = gap; i < n; ++i) {
             T key = data[i];

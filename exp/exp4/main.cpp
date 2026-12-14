@@ -90,8 +90,8 @@ void print_summary(const mystl::vector<Record>& sorted) {
     std::cout << "P50=" << (p50 ? absolute_error(sorted[static_cast<mystl::size_type>(p50 - 1)]) : 0)
               << " P95=" << (p95 ? absolute_error(sorted[static_cast<mystl::size_type>(p95 - 1)]) : 0)
               << " P99=" << (p99 ? absolute_error(sorted[static_cast<mystl::size_type>(p99 - 1)]) : 0)
-              << " 最大绝对误差=" << (n ? absolute_error(sorted[static_cast<mystl::size_type>(n - 1)]) : 0)
-              << " 超差数=" << out << '\n';
+              << " MAX=" << (n ? absolute_error(sorted[static_cast<mystl::size_type>(n - 1)]) : 0)
+              << " OUT=" << out << '\n';
 }
 
 void print_abs_sequence(const mystl::vector<Record>& records) {
